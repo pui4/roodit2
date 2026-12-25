@@ -8,7 +8,7 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
-    "neonize>=0.15.0",
+    "neonize>=0.10.0",
 ]
 
 [project.scripts]
